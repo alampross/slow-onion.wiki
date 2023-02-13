@@ -1,7 +1,6 @@
-### The commands listed below are some of the most useful and most frequently used Linux commands.
+## The commands listed below are some of the most useful and most frequently used Linux commands.
 
-### **Top 50 Linux Commands You Must Know as a Regular User**
-![Top_50_Linux_Commands-1](https://user-images.githubusercontent.com/124075735/216835739-639ce444-f222-4cee-a261-65e9c27075a4.png)
+**Top 50 Linux Commands You Must Know as a Regular User**
 
 * `ls` - The most frequently used command in Linux to list directories
 * `pwd` - Print working directory command in Linux
